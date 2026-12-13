@@ -2,7 +2,7 @@
 
 This repository contains the R scripts used for the analyses reported in:
 
-Bakir H.A., Farooqui A., Qannan A., Korayem M., Thornton L., El-Haj N., Mohammad F. (2026). Epigenome-wide DNA methylation profiling of peripheral blood in children with cerebral palsy and their unaffected siblings. *European Journal of Medical Research* (under review).
+Bakir H.A., Farooqui A., Qannan A., Korayem M., Thornton L., El-Haj N., Mohammad F. (2026). Epigenome-wide DNA methylation profiling of peripheral blood in children with cerebral palsy and their unaffected siblings. (under review).
 
 Peripheral-blood DNA methylation was measured on the Illumina Infinium MethylationEPIC v2.0 BeadChip in 58 children with cerebral palsy (CP) and 36 unaffected sibling controls. The scripts cover data import, quality control and normalisation, differential methylation at the CpG and region level, sensitivity analyses for batch and cell-composition adjustment, gene-set enrichment, epigenetic clocks, co-methylation network analysis, and exploratory clinical and genetic subgroup analyses.
 
